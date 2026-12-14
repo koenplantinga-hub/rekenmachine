@@ -35,7 +35,7 @@ Al het andere op het scherm buiten het venster blijft zwart: er is geen schermvu
     rij 3 = B C F G H J, rij 4 = K M P V W Z; ×10ˣ = X, Ans = Q.
   * **Alfabet**: A–X in rijen van zes, ×10ˣ = Y, Ans = Z (de eerste versie).
   * **QWERTY-volgorde**: de letters in toetsenbordvolgorde, in rijen van zes.
-  * **QWERTY (kolommen)**: de linkerzes kolommen van een echt toetsenbord, met de letters precies onder elkaar zoals je gewend bent: rij 1 = Q W E R T Y, rij 2 = A S D F G H, rij 3 = Z X C V B N. Rij 4 = de rechterletters in toetsenbordvolgorde (U I O P J K); ×10ˣ = L, Ans = M.
+  * **QWERTY (compact)**: elke letter staat in dezelfde rij als op een echt toetsenbord, van links naar rechts in toetsenbordvolgorde. Rij 1 = E R T U I O (bovenste toetsenbordrij), rij 2 = A S D G H L (middelste), rij 3 = Z C V B N M (onderste). De minder gebruikte letters staan in rij 4 (W Y P F J K); ×10ˣ = X, Ans = Q. Volgens de woordenlijst staat zo ongeveer 91% van de aanslagen in de juiste rij (bij QWERTY-volgorde 45%).
   Dezelfde letters gelden in de rekenmachine met ALPHA.
 * **Autocorrectie** (`js/autocorrect.js` + `js/words.js`, uit te zetten onder MENU → 8 → 3): als je een spatie of leesteken typt, verbetert hij het woord ervoor, maar alleen als hij het zeker weet.
   Hij kijkt naar: een naburige toets geraakt (volgens de gekozen letterindeling), twee letters omgewisseld, bij langere woorden een toets overgeslagen, te veel of dubbel ingedrukt.
