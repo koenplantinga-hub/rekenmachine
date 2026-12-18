@@ -44,7 +44,14 @@ Bediening, overal hetzelfde en **zonder de kleine pijltjes**:
 | `×10ˣ` | LCD- of kleurstijl |
 | `SHIFT` | verborgen thuisknop: meteen de gewone rekenmachine |
 
-Vasthouden werkt (hoger springen in Dino, turbo in Racer, stijgen met de helikopter, batje bewegen). Tikken op het scherm telt als `5`; tik rechtsboven in de hoek om terug te gaan.
+Vasthouden werkt (hoger springen in Dino, turbo in Racer, stijgen met de helikopter, batje bewegen).
+
+**Ook op het scherm te spelen** (handig zonder hoes, of als de toetsen even niet lekker liggen); het titelscherm van elke game noemt het:
+* **Vegen** = richting in Pac-Man, Snake, 2048, Lichtfietsen en Racer (omhoog/omlaag; vinger stil vasthouden = turbo). In Blokken: vegen = schuiven, tik = draaien, omlaag vegen = laten vallen, omhoog = bewaren.
+* **Tikken / vasthouden** = actie in Dino (omlaag vegen = bukken), Flappy, Helikopter en Stapelen.
+* **Slepen**: het batje in Breakout (tik = afschieten) en Pong, het kanon in Invaders (vinger erop = ook schieten). In Asteroids draait het schip naar je vinger, lang vasthouden = gas, tik = schieten.
+* **Op de plek tikken**: een mol in Mol meppen, een vakje in Mijnenveger (lang drukken = vlag).
+* Rechtsboven in de hoek tikken = pauze/terug. Snelrekenen gaat alleen met de cijfertoetsen.
 Bijzonder: in **Mol meppen** zijn de 9 holen de toetsen `7 8 9 / 4 5 6 / 1 2 3`, in **Snelrekenen** typ je het antwoord met de cijfers (`.` wist), in **Pong** speelt een tweede speler mee met `9`/`3`, en in **Blokken** draait `7` andersom.
 Elke game toont eerst een titelscherm met de bediening; records worden per game bewaard (Mijnenveger: snelste tijd) en staan in de lijst.
 In de lijst: `8`/`2` (of ▲▼) kiezen, `5` of `=` starten, of tik op een game.
