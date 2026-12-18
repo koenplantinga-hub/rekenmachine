@@ -12,7 +12,7 @@ in `app/src/main/assets/www/` (of wordt ze van een URL geladen).
 | **AI (LCD)** | AI-chat op het LCD. Scherm gedimd. Typen met de toetsen (ALPHA = letters). |
 | **AI (donker)** | De gewone donkere chat-UI (bubbels, gewoon lettertype, vet en lijstjes), ook alleen in het LCD-venster en bediend met de toetsen. Eigen helderheid. Antwoorden mogen iets langer. |
 
-Wisselen: toets **MENU** (op het LCD). De app start in de laatst gebruikte modus.
+Wisselen: toets **MENU** (op het LCD). De app start in de laatst gebruikte modus. **MENU → 4 = Games** (zie hieronder).
 Al het andere op het scherm buiten het venster blijft zwart: er is geen schermvullende UI meer.
 
 ## Toetsen in de twee AI-modi (LCD en donker)
@@ -27,9 +27,31 @@ Al het andere op het scherm buiten het venster blijft zwart: er is geen schermvu
 * `▲▼` scrolt het antwoord. In het venster zelf scrollen kan ook gewoon met een vinger.
 * Alles wat **op het LCD** staat bedien je ook door het aan te raken, zie *Aanraken in het schermpje* hieronder.
 
+## Games (MENU → 4)
+
+17 games die in het LCD-venster draaien: **Dino-run, Flappy vogel, Pac-Man, Pong, Snake, Blokken** (vallende blokken), **Breakout, Invaders, Asteroids, 2048, Mijnenveger, Racer, Helikopter, Stapelen, Lichtfietsen** (tron), **Mol meppen** en **Snelrekenen**.
+Een deel staat standaard in rekenmachinestijl (groen LCD met pixelraster), een deel in kleur; **×10ˣ** wisselt per game tussen de twee en de app onthoudt je keuze.
+
+Bediening, overal hetzelfde en **zonder de kleine pijltjes**:
+
+| Toets | In een game |
+|---|---|
+| `8` `2` `4` `6` | omhoog, omlaag, links, rechts (zoals een numeriek toetsenblok) |
+| `5` of `=` | actie: springen, schieten, draaien, laten vallen, starten |
+| `0` | tweede knop (vlag, bewaren, hyperruimte) |
+| `DEL` | pauze |
+| `AC` / `MENU` | pauze, nog een keer = terug naar de lijst |
+| `×10ˣ` | LCD- of kleurstijl |
+| `SHIFT` | verborgen thuisknop: meteen de gewone rekenmachine |
+
+Vasthouden werkt (hoger springen in Dino, turbo in Racer, stijgen met de helikopter, batje bewegen). Tikken op het scherm telt als `5`; tik rechtsboven in de hoek om terug te gaan.
+Bijzonder: in **Mol meppen** zijn de 9 holen de toetsen `7 8 9 / 4 5 6 / 1 2 3`, in **Snelrekenen** typ je het antwoord met de cijfers (`.` wist), in **Pong** speelt een tweede speler mee met `9`/`3`, en in **Blokken** draait `7` andersom.
+Elke game toont eerst een titelscherm met de bediening; records worden per game bewaard (Mijnenveger: snelste tijd) en staan in de lijst.
+In de lijst: `8`/`2` (of ▲▼) kiezen, `5` of `=` starten, of tik op een game.
+
 ## Sneller typen: letterindeling en autocorrectie
 
-* **Letterindeling** (MENU → 8 → 2, of Alle instellingen): de 24 letters op de functietoetsen (4×6) plus de letters op ×10ˣ en Ans.
+* **Letterindeling** (MENU → 9 → 2, of Alle instellingen): de 24 letters op de functietoetsen (4×6) plus de letters op ×10ˣ en Ans.
   De indelingen staan in `js/geometry.js` (`LAYOUTS`) en in `achtergrond2.py` (stickers); houd ze gelijk.
   * **Klinkers bovenaan** (standaard): rij 1 = A E I O U Y, rij 2 = D L N R S T (de meest gebruikte medeklinkers),
     rij 3 = B C F G H J, rij 4 = K M P V W Z; ×10ˣ = X, Ans = Q.
@@ -37,7 +59,7 @@ Al het andere op het scherm buiten het venster blijft zwart: er is geen schermvu
   * **QWERTY-volgorde**: de letters in toetsenbordvolgorde, in rijen van zes.
   * **QWERTY (compact)**: elke letter staat in dezelfde rij als op een echt toetsenbord, van links naar rechts in toetsenbordvolgorde. Rij 1 = E R T U I O (bovenste toetsenbordrij), rij 2 = A S D G H L (middelste), rij 3 = Z C V B N M (onderste). De minder gebruikte letters staan in rij 4 (W Y P F J K); ×10ˣ = X, Ans = Q. Volgens de woordenlijst staat zo ongeveer 91% van de aanslagen in de juiste rij (bij QWERTY-volgorde 45%).
   Dezelfde letters gelden in de rekenmachine met ALPHA.
-* **Autocorrectie** (`js/autocorrect.js` + `js/words.js`, uit te zetten onder MENU → 8 → 3): als je een spatie of leesteken typt, verbetert hij het woord ervoor, maar alleen als hij het zeker weet.
+* **Autocorrectie** (`js/autocorrect.js` + `js/words.js`, uit te zetten onder MENU → 9 → 3): als je een spatie of leesteken typt, verbetert hij het woord ervoor, maar alleen als hij het zeker weet.
   Hij kijkt naar: een naburige toets geraakt (volgens de gekozen letterindeling), twee letters omgewisseld, bij langere woorden een toets overgeslagen, te veel of dubbel ingedrukt.
   Woorden die bestaan (lijst van 72.000 woorden in een Bloom-filter, plus alles wat jij zelf gebruikt), woorden korter dan 4 letters en woorden met cijfers laat hij met rust.
   **DEL** direct na een verbetering zet het oorspronkelijke woord terug en onthoudt dat het goed was. Op de tests van `build_words.py`/`js/autocorrect.js`:
@@ -64,10 +86,10 @@ dichtstbijzijnde van de 52 toetsen gekoppeld; aanrakingen **in** het venster gaa
 
 
 * Standaardposities komen uit het ontwerp (`js/geometry.js`, alles in mm).
-* **Kalibreren** (MENU → 6): elke toets 2 keer indrukken, de app onthoudt de echte plek. Doe dit één keer met de telefoon in de hoes. Tik op het LCD-venster om een toets over te slaan.
-* **Toetstest** (MENU → 7): toont welke toets herkend wordt en hoe ver de aanraking ernaast zat.
-* **Weergave en typen** (MENU → 8): **Letters** (de letterindeling, - en +), **Autocorrectie** aan/uit, **Toetsen op scherm** (tekent alle toetsen op de telefoon, om zonder hoes te gebruiken; dan staat de helderheid op normaal), lettergrootte, het venster verschuiven of vergroten in stapjes van 0,1 mm (- en +), rood kader om het venster en toetszones zichtbaar maken. Helderheid staat in MENU → 5 (per modus apart).
-* **Alle instellingen** (MENU → 9): een schermvullende pagina met sliders, systeemprompts en (in de browser) API-sleutel. Die pagina is alleen aan te raken met de telefoon **uit** de hoes.
+* **Kalibreren** (MENU → 7): elke toets 2 keer indrukken, de app onthoudt de echte plek. Doe dit één keer met de telefoon in de hoes. Tik op het LCD-venster om een toets over te slaan.
+* **Toetstest** (MENU → 8): toont welke toets herkend wordt en hoe ver de aanraking ernaast zat.
+* **Weergave en typen** (MENU → 9): **Letters** (de letterindeling, - en +), **Autocorrectie** aan/uit, **Toetsen op scherm** (tekent alle toetsen op de telefoon, om zonder hoes te gebruiken; dan staat de helderheid op normaal), lettergrootte, het venster verschuiven of vergroten in stapjes van 0,1 mm (- en +), rood kader om het venster en toetszones zichtbaar maken. Helderheid staat in MENU → 6 (per modus apart).
+* **Alle instellingen** (laatste rij van het menu): een schermvullende pagina met sliders, systeemprompts en (in de browser) API-sleutel. Die pagina is alleen aan te raken met de telefoon **uit** de hoes.
 
 ## Bestanden
 
@@ -78,6 +100,7 @@ js/geometry.js    maten van hoes, venster en alle toetsen (mm) + omrekenen naar 
 js/calc.js        rekenmachine-engine (testbaar in node: UMD)
 js/ai.js          verbinding met Google Gemini (brug, directe API of demo)
 js/autocorrect.js autocorrectie (woordcontrole, verbeteren, leren van wat je verstuurt)
+js/games.js       de games: speler (canvas in het LCD, LCD- of kleurstijl, pauze, records) en 17 games
 js/words.js       woordenlijst + Bloom-filter voor de autocorrectie (gegenereerd)
 js/app.js         modi, menu, kalibratie, camera, instellingenpagina, simulator
 fonts/VT323-Regular.ttf   LCD-lettertype (SIL OFL)
@@ -103,7 +126,7 @@ Antwoorden (app → web) via `window.numeraOnAI(requestId, kind, payload)` (`num
 * `kind = "done"`: stream is klaar (HTTP-verbinding gesloten).
 * `kind = "error"`: `payload` is een korte tekst, bij een HTTP-fout `HTTP <code>: <foutbericht uit de body>`, anders bijvoorbeeld `Unable to resolve host`. De web-code maakt er een korte Nederlandse melding van.
 
-Oude apps die alleen `askClaude` hebben geven op het LCD de melding `APP MOET BIJGEWERKT`, tenzij je in MENU → 9 (Alle instellingen) zelf een Gemini-sleutel invult: dan roept de pagina Gemini zelf aan (sleutel blijft in de pagina op de telefoon).
+Oude apps die alleen `askClaude` hebben geven op het LCD de melding `APP MOET BIJGEWERKT`, tenzij je in Alle instellingen (laatste rij van het menu) zelf een Gemini-sleutel invult: dan roept de pagina Gemini zelf aan (sleutel blijft in de pagina op de telefoon).
 
 Camerabeelden maakt de web-code zelf (`getUserMedia`, achtercamera) en stuurt ze als base64-JPEG in `bodyJson`.
 Dus: de WebView moet `CAMERA` mogen gebruiken en `onPermissionRequest` goedkeuren.
@@ -112,7 +135,7 @@ Dus: de WebView moet `CAMERA` mogen gebruiken en `onPermissionRequest` goedkeure
 
 Op een breed scherm verschijnt een simulator: links de telefoon, rechts de toetsen zoals op de sticker.
 Het computertoetsenbord werkt ook: cijfers, `Enter` (=), `Backspace` (DEL), `Esc` (AC), `Tab` (ALPHA), pijlen, letters A–X in de AI-modus.
-Zonder sleutel geeft de AI een demo-antwoord. Een Gemini-sleutel (uit Google AI Studio) voor testen zet je onder MENU → 9 (Alle instellingen)
+Zonder sleutel geeft de AI een demo-antwoord. Een Gemini-sleutel (uit Google AI Studio) voor testen zet je onder Alle instellingen (laatste rij van het menu)
 (wordt alleen in deze browser opgeslagen, gebruik hem dus nooit op een gedeelde computer).
 
 `?mode=calc`, `?mode=ai` of `?mode=normal` aan de URL kiest de startmodus.
